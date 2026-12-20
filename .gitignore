@@ -1,0 +1,26 @@
+# Compiled classes & archives
+*.class
+*.jar
+*.war
+*.ear
+target/
+build/
+out/
+bin/
+
+# Maven / Gradle local wrappers & caches
+.gradle/
+.mvn/wrapper/maven-wrapper.jar
+
+# IDE metadata (adjust if your team intentionally tracks Eclipse/VS Code configs)
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# OS & environment files
+.DS_Store
+Thumbs.db
+.env
