@@ -1,6 +1,6 @@
-package com.vault.service;
+package service;
 
-import com.vault.model.Purchase;
+import model.Purchase;
 import java.util.ArrayList;
 import java.util.List;
 

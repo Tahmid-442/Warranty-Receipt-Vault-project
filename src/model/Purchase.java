@@ -1,4 +1,4 @@
-package com.vault.model;
+package model;
 
 import java.time.LocalDate;
 

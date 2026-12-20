@@ -1,8 +1,8 @@
-package com.vault.ui;
+package ui;
 
-import com.vault.model.Purchase;
-import com.vault.model.Warranty;
-import com.vault.service.VaultService;
+import model.Purchase;
+import model.Warranty;
+import service.VaultService;
 import java.awt.BorderLayout;
 import java.awt.Color;
 import java.awt.Component;

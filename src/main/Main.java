@@ -1,7 +1,7 @@
-package com.vault.main;
+package main;
 
-import com.vault.service.VaultService;
-import com.vault.ui.VaultGUI;
+import service.VaultService;
+import ui.VaultGUI;
 import javax.swing.SwingUtilities;
 
 public class Main {
